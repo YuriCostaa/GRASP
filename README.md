@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="GRASP" src="./assets/banner-dark.svg" width="100%">
+</picture>
+
 O sistema simula o cadastro simples de pedidos de uma lanchonete.
 
 ## Padrões GRASP Utilizados e Justificativas
